@@ -1,0 +1,15 @@
+{
+  "todoist_token": "YOUR_TODOIST_API_TOKEN_HERE",
+  "default_filter": "today | overdue",
+  "output_format": "json",
+  "include_completed": false,
+  "preset_filters": [
+    "today | overdue",
+    "7 days",
+    "#urgent & today",
+    "#work & today",
+    "#home & today",
+    "p1",
+    "no date"
+  ]
+}

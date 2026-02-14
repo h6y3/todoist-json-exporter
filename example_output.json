@@ -1,0 +1,311 @@
+{
+  "metadata": {
+    "export_timestamp": "2024-01-15T14:30:00.000Z",
+    "filter_applied": "today | overdue",
+    "total_tasks": 8,
+    "total_projects_with_tasks": 3
+  },
+  "projects": [
+    {
+      "id": "2301234567",
+      "name": "Work - Client Projects",
+      "color": "blue",
+      "is_favorite": true,
+      "view_style": "list",
+      "task_count": 4
+    },
+    {
+      "id": "2301234568",
+      "name": "Personal - Home",
+      "color": "green",
+      "is_favorite": false,
+      "view_style": "list",
+      "task_count": 3
+    },
+    {
+      "id": "2301234569",
+      "name": "Learning - Python",
+      "color": "purple",
+      "is_favorite": true,
+      "view_style": "list",
+      "task_count": 1
+    }
+  ],
+  "tasks": [
+    {
+      "id": "7890123456",
+      "content": "Review and approve Q4 budget proposal from finance team",
+      "description": "Need to check projected expenses for next quarter and ensure alignment with annual goals. Schedule follow-up meeting if needed.",
+      "project_id": "2301234567",
+      "project_name": "Work - Client Projects",
+      "created_at": "2024-01-10T09:00:00.000Z",
+      "due": {
+        "date": "2024-01-15",
+        "is_recurring": false,
+        "datetime": "2024-01-15T17:00:00.000Z",
+        "string": "today at 5pm",
+        "timezone": "America/New_York"
+      },
+      "priority": 2,
+      "labels": ["office", "computer", "review", "medium", "important"],
+      "label_details": [
+        { "name": "office", "color": "charcoal", "is_favorite": false },
+        { "name": "computer", "color": "grey", "is_favorite": false },
+        { "name": "review", "color": "blue", "is_favorite": false },
+        { "name": "medium", "color": "yellow", "is_favorite": false },
+        { "name": "important", "color": "red", "is_favorite": true }
+      ],
+      "parent_id": null,
+      "order": 1,
+      "section_id": null,
+      "assignee_id": null,
+      "assigner_id": null,
+      "comment_count": 2,
+      "is_completed": false,
+      "is_overdue": false,
+      "days_until_due": 0
+    },
+    {
+      "id": "7890123457",
+      "content": "Fix production bug in authentication module",
+      "description": "Users reporting intermittent login failures. Check logs and session management. Priority: critical.",
+      "project_id": "2301234567",
+      "project_name": "Work - Client Projects",
+      "created_at": "2024-01-14T14:23:00.000Z",
+      "due": {
+        "date": "2024-01-15",
+        "is_recurring": false,
+        "datetime": "2024-01-15T12:00:00.000Z",
+        "string": "today at noon",
+        "timezone": "America/New_York"
+      },
+      "priority": 1,
+      "labels": ["online", "computer", "urgent", "deep-work", "office"],
+      "label_details": [
+        { "name": "online", "color": "sky_blue", "is_favorite": false },
+        { "name": "computer", "color": "grey", "is_favorite": false },
+        { "name": "urgent", "color": "red", "is_favorite": true },
+        { "name": "deep-work", "color": "violet", "is_favorite": false },
+        { "name": "office", "color": "charcoal", "is_favorite": false }
+      ],
+      "parent_id": null,
+      "order": 2,
+      "section_id": null,
+      "assignee_id": null,
+      "assigner_id": null,
+      "comment_count": 5,
+      "is_completed": false,
+      "is_overdue": true,
+      "days_until_due": -1
+    },
+    {
+      "id": "7890123458",
+      "content": "Call dentist to schedule cleaning appointment",
+      "description": "Last cleaning was 6 months ago. Prefer morning appointments. Phone: 555-0123",
+      "project_id": "2301234568",
+      "project_name": "Personal - Home",
+      "created_at": "2024-01-12T08:15:00.000Z",
+      "due": {
+        "date": "2024-01-16",
+        "is_recurring": false,
+        "datetime": null,
+        "string": "tomorrow",
+        "timezone": null
+      },
+      "priority": 3,
+      "labels": ["phone", "quick", "errands"],
+      "label_details": [
+        { "name": "phone", "color": "mint_green", "is_favorite": false },
+        { "name": "quick", "color": "lime_green", "is_favorite": false },
+        { "name": "errands", "color": "taupe", "is_favorite": false }
+      ],
+      "parent_id": null,
+      "order": 1,
+      "section_id": null,
+      "assignee_id": null,
+      "assigner_id": null,
+      "comment_count": 0,
+      "is_completed": false,
+      "is_overdue": false,
+      "days_until_due": 1
+    },
+    {
+      "id": "7890123459",
+      "content": "Grocery shopping for weekend meal prep",
+      "description": "Buy ingredients for: pasta primavera, chicken stir-fry, overnight oats. Check pantry before going.",
+      "project_id": "2301234568",
+      "project_name": "Personal - Home",
+      "created_at": "2024-01-13T19:30:00.000Z",
+      "due": {
+        "date": "2024-01-15",
+        "is_recurring": false,
+        "datetime": null,
+        "string": "today",
+        "timezone": null
+      },
+      "priority": 3,
+      "labels": ["errands", "medium", "evening"],
+      "label_details": [
+        { "name": "errands", "color": "taupe", "is_favorite": false },
+        { "name": "medium", "color": "yellow", "is_favorite": false },
+        { "name": "evening", "color": "grape", "is_favorite": false }
+      ],
+      "parent_id": null,
+      "order": 2,
+      "section_id": null,
+      "assignee_id": null,
+      "assigner_id": null,
+      "comment_count": 0,
+      "is_completed": false,
+      "is_overdue": false,
+      "days_until_due": 0
+    },
+    {
+      "id": "7890123460",
+      "content": "Complete Python course module on async/await",
+      "description": "Module 7 of the Async Programming course. Includes 3 video lessons and coding exercises. Estimated time: 2 hours.",
+      "project_id": "2301234569",
+      "project_name": "Learning - Python",
+      "created_at": "2024-01-11T20:00:00.000Z",
+      "due": {
+        "date": "2024-01-17",
+        "is_recurring": false,
+        "datetime": null,
+        "string": "in 2 days",
+        "timezone": null
+      },
+      "priority": 2,
+      "labels": ["online", "computer", "learning", "deep-work", "long", "evening"],
+      "label_details": [
+        { "name": "online", "color": "sky_blue", "is_favorite": false },
+        { "name": "computer", "color": "grey", "is_favorite": false },
+        { "name": "learning", "color": "violet", "is_favorite": true },
+        { "name": "deep-work", "color": "violet", "is_favorite": false },
+        { "name": "long", "color": "orange", "is_favorite": false },
+        { "name": "evening", "color": "grape", "is_favorite": false }
+      ],
+      "parent_id": null,
+      "order": 1,
+      "section_id": null,
+      "assignee_id": null,
+      "assigner_id": null,
+      "comment_count": 1,
+      "is_completed": false,
+      "is_overdue": false,
+      "days_until_due": 2
+    },
+    {
+      "id": "7890123461",
+      "content": "Prepare slides for team presentation on API redesign",
+      "description": "20 minute presentation. Cover: current pain points, proposed architecture, migration timeline. Audience: 15 engineers.",
+      "project_id": "2301234567",
+      "project_name": "Work - Client Projects",
+      "created_at": "2024-01-09T11:45:00.000Z",
+      "due": {
+        "date": "2024-01-16",
+        "is_recurring": false,
+        "datetime": "2024-01-16T14:00:00.000Z",
+        "string": "tomorrow at 2pm",
+        "timezone": "America/New_York"
+      },
+      "priority": 2,
+      "labels": ["computer", "creative", "planning", "medium", "office"],
+      "label_details": [
+        { "name": "computer", "color": "grey", "is_favorite": false },
+        { "name": "creative", "color": "magenta", "is_favorite": false },
+        { "name": "planning", "color": "blue", "is_favorite": false },
+        { "name": "medium", "color": "yellow", "is_favorite": false },
+        { "name": "office", "color": "charcoal", "is_favorite": false }
+      ],
+      "parent_id": null,
+      "order": 3,
+      "section_id": null,
+      "assignee_id": null,
+      "assigner_id": null,
+      "comment_count": 3,
+      "is_completed": false,
+      "is_overdue": false,
+      "days_until_due": 1
+    },
+    {
+      "id": "7890123462",
+      "content": "Water plants and check soil moisture",
+      "description": "Check all indoor plants, especially the fiddle leaf fig and snake plant. Water only if soil is dry 1-2 inches down.",
+      "project_id": "2301234568",
+      "project_name": "Personal - Home",
+      "created_at": "2024-01-14T07:30:00.000Z",
+      "due": {
+        "date": "2024-01-15",
+        "is_recurring": true,
+        "datetime": null,
+        "string": "every Monday",
+        "timezone": null
+      },
+      "priority": 4,
+      "labels": ["home", "quick", "routine"],
+      "label_details": [
+        { "name": "home", "color": "olive_green", "is_favorite": false },
+        { "name": "quick", "color": "lime_green", "is_favorite": false },
+        { "name": "routine", "color": "grey", "is_favorite": false }
+      ],
+      "parent_id": null,
+      "order": 3,
+      "section_id": null,
+      "assignee_id": null,
+      "assigner_id": null,
+      "comment_count": 0,
+      "is_completed": false,
+      "is_overdue": false,
+      "days_until_due": 0
+    },
+    {
+      "id": "7890123463",
+      "content": "Review pull request #247 for OAuth implementation",
+      "description": "PR from Alex adding OAuth2 support. Need to verify: security best practices, test coverage, error handling. Related to auth bug fix.",
+      "project_id": "2301234567",
+      "project_name": "Work - Client Projects",
+      "created_at": "2024-01-13T16:20:00.000Z",
+      "due": {
+        "date": "2024-01-15",
+        "is_recurring": false,
+        "datetime": "2024-01-15T16:00:00.000Z",
+        "string": "today at 4pm",
+        "timezone": "America/New_York"
+      },
+      "priority": 2,
+      "labels": ["online", "computer", "review", "medium", "office", "deep-work"],
+      "label_details": [
+        { "name": "online", "color": "sky_blue", "is_favorite": false },
+        { "name": "computer", "color": "grey", "is_favorite": false },
+        { "name": "review", "color": "blue", "is_favorite": false },
+        { "name": "medium", "color": "yellow", "is_favorite": false },
+        { "name": "office", "color": "charcoal", "is_favorite": false },
+        { "name": "deep-work", "color": "violet", "is_favorite": false }
+      ],
+      "parent_id": null,
+      "order": 4,
+      "section_id": null,
+      "assignee_id": null,
+      "assigner_id": null,
+      "comment_count": 7,
+      "is_completed": false,
+      "is_overdue": false,
+      "days_until_due": 0
+    }
+  ],
+  "summary": {
+    "by_priority": {
+      "p1": 1,
+      "p2": 4,
+      "p3": 2,
+      "p4": 1
+    },
+    "with_due_dates": 8,
+    "overdue": 1,
+    "by_project": {
+      "Work - Client Projects": 4,
+      "Personal - Home": 3,
+      "Learning - Python": 1
+    }
+  }
+}
